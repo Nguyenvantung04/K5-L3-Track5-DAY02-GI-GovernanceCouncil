@@ -10,7 +10,7 @@
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Vai trong phiên họp | Phần việc phụ trách |
 |---:|---|---|---|---|---|
 | 1 | @BSFactor | | | Chủ tịch hội đồng | Chủ trì phiên họp, điều phối thảo luận, chốt và ký biên bản 0003 (Phần B) |
-| 2 | @nguyenquangtiep | | | Trưởng phòng Marketing | Trình bày đề xuất MKT-07 (Phần A & B), đề xuất phương án kinh doanh |
+| 2 | @nguyenquangtiep | Nguyễn Quang Tiệp | 2A202603946 | Trưởng phòng Marketing | Trình bày đề xuất MKT-07 (Phần A & B), đề xuất phương án kinh doanh |
 | 3 | @phamtuan2xx3-alt | | | Trưởng khối vận hành | Owner dữ liệu chuyến đi, đặt điều kiện và ký biên bản 0002 (Phần A) |
 | 4 | @NguyenQuangDao | | | Steward dữ liệu chuyến đi | Đánh giá chất lượng dữ liệu, định nghĩa điểm đón/trả và lọc số rác |
 | 5 | @thbao4545 | | | DPO | Thẩm định căn cứ pháp lý theo Luật 91/2025/QH15 cho Phần A & B |
