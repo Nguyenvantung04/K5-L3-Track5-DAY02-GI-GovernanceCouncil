@@ -14,7 +14,7 @@
 | 3 | @phamtuan2xx3-alt | | | Trưởng khối vận hành | Owner dữ liệu chuyến đi, đặt điều kiện và ký biên bản 0002 (Phần A) |
 | 4 | @NguyenQuangDao | | | Steward dữ liệu chuyến đi | Đánh giá chất lượng dữ liệu, định nghĩa điểm đón/trả và lọc số rác |
 | 5 | @thbao4545 | | | DPO | Thẩm định căn cứ pháp lý theo Luật 91/2025/QH15 cho Phần A & B |
-| 6 | @uscalurn | | | Data Engineering | Đề xuất phương án kỹ thuật lọc danh sách, phân quyền và cơ chế opt-out |
+| 6 | @uscalurn | Nguyễn Minh Nhân | 2A202603723 | Data Engineering | Đề xuất phương án kỹ thuật lọc danh sách, phân quyền và cơ chế opt-out |
 | 7 | @Nguyenvantung04 | | | Quan sát viên | Ghi chép phiên họp, tổng hợp RACI và chấm phiếu quan sát viên |
 
 ## INDIVIDUAL
